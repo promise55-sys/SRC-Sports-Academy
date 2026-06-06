@@ -1,0 +1,582 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="SRC Sports Academy – Pentecost University's premier sports development platform offering Football, Rugby, Taekwondo, Wrestling, Judo, Volleyball and more." />
+  <title>Home | SRC Sports Academy</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preload" href="https://assets.mixkit.co/videos/preview/mixkit-athlete-running-on-a-track-at-dusk-24340-large.mp4" as="video" type="video/mp4">
+  <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;600;700&family=Open+Sans:wght@400;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+  <script src="js/main.js" defer></script>
+  <!-- Add a spin animation for the AJAX loader -->
+  <style>@keyframes spin { 0% { transform: rotate(0deg); } 100% { transform: rotate(360deg); } }</style>
+</head>
+<body>
+
+<!-- PRELOADER -->
+<div id="preloader">
+  <video autoplay muted loop playsinline class="preloader-video">
+    <source src="https://assets.mixkit.co/videos/preview/mixkit-athlete-running-on-a-track-at-dusk-24340-large.mp4" type="video/mp4">
+  </video>
+  <div class="preloader-content">
+    <div class="nav-logo" style="font-size: 2rem;">⚡ SRC <span>SPORTS</span></div>
+    <p style="color: var(--primary); letter-spacing: 5px; margin-top: 1rem;">LOADING EXCELLENCE...</p>
+  </div>
+</div>
+
+<!-- Skip to content -->
+<a href="#main-content" class="skip-link">Skip to main content</a>
+
+<!-- Visitor Counter Bar -->
+<div class="visitor-counter" role="status" aria-live="polite">
+  🏆 Welcome! You are visitor <span id="visitor-count">1,248</span> to SRC Sports Academy
+</div>
+
+<!-- NEWS TICKER -->
+<div class="news-ticker-bar" role="region" aria-label="Academy Announcements">
+  <div class="ticker-label">LIVE NEWS</div>
+  <div class="ticker-text-wrap">
+    <div class="ticker-text">
+      <span>🚀 Registration for the 2026 Sports Season is now officially open! Join now for early bird discounts.</span>
+      <span>🏆 Congratulations to the SRC Football Team for reaching the Regional Finals! Match starts June 14.</span>
+      <span>🥋 New Taekwondo and Judo beginners classes starting next Monday at the SRC Indoor Hall.</span>
+      <span>📅 Check the Events page for the updated Inter-Departmental Cup fixtures.</span>
+    </div>
+  </div>
+</div>
+
+<!-- NAVBAR -->
+<nav id="navbar" role="navigation" aria-label="Main navigation">
+  <div class="nav-container">
+    <a href="index.html" class="nav-logo" aria-label="SRC Sports Academy Home">
+      <div class="nav-logo-icon" aria-hidden="true">⚡</div>
+      SRC <span>SPORTS</span>
+    </a>
+
+    <ul class="nav-links" role="list">
+      <li><a href="index.html" class="active">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="activities.html">Activities</a></li>
+      <li><a href="events.html">Events</a></li>
+      <li><a href="blog.html">Blog</a></li>
+      <li><a href="register.html">Register</a></li>
+      <li><a href="book.html" class="nav-book-btn">Book Now</a></li>
+    </ul>
+
+    <div class="search-wrap nav-search" role="search">
+      <input type="search" id="search-input" placeholder="Search…" aria-label="Search the site" autocomplete="off" />
+      <button type="button" aria-label="Submit search">🔍</button>
+      <div id="search-results" role="listbox" aria-label="Search results"></div>
+    </div>
+
+    <button class="hamburger" aria-label="Open navigation menu" aria-expanded="false" aria-controls="mobile-nav">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+
+  <!-- Mobile Nav -->
+  <nav class="mobile-nav" id="mobile-nav" aria-label="Mobile navigation">
+    <a href="index.html" class="active">🏠 Home</a>
+    <a href="about.html">ℹ️ About</a>
+    <a href="activities.html">🥊 Activities</a>
+    <a href="events.html">📅 Events</a>
+    <a href="blog.html">📰 Blog</a>
+    <a href="register.html">📝 Register</a>
+    <a href="book.html" class="nav-book-btn">📌 Book Now</a>
+  </nav>
+</nav>
+
+<!-- ===================== HERO ===================== -->
+<main id="main-content">
+<section class="hero" aria-label="Hero – Welcome to SRC Sports Academy">
+  <div class="hero-video-wrap" aria-hidden="true">
+    <video autoplay muted loop playsinline poster="https://images.unsplash.com/photo-1574629810360-7efbbe195018?auto=format&fit=crop&w=1280&q=80">
+      <!-- Real high-quality stadium background video -->
+      <source src="https://assets.mixkit.co/videos/preview/mixkit-football-player-running-with-the-ball-3037-large.mp4" type="video/mp4">
+      Your browser does not support video.
+    </video>
+  </div>
+  <div class="hero-overlay" aria-hidden="true"></div>
+
+  <div class="hero-content">
+    <div class="hero-badge">Pentecost University SRC Initiative</div>
+    <h1>Welcome to <span>SRC Sports Academy</span></h1>
+    <p>Elevating athletic excellence and community pride through world-class sports programs, cutting-edge training, and unwavering team spirit.</p>
+    <div class="hero-btns">
+      <a href="book.html" class="btn btn-primary">📌 Book a Session</a>
+      <a href="about.html" class="btn btn-outline">Discover More</a>
+    </div>
+  </div>
+
+  <div class="hero-stats" aria-label="Academy statistics">
+    <div class="hero-stat">
+      <div class="hero-stat-num">10+</div>
+      <div class="hero-stat-label">Sports</div>
+    </div>
+    <div class="hero-stat">
+      <div class="hero-stat-num">500+</div>
+      <div class="hero-stat-label">Athletes</div>
+    </div>
+    <div class="hero-stat">
+      <div class="hero-stat-num">25+</div>
+      <div class="hero-stat-label">Coaches</div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== HIGHLIGHTS CAROUSEL ===================== -->
+<section class="section" aria-labelledby="highlights-title">
+  <div class="container">
+    <p class="section-title" id="highlights-title">Highlights</p>
+    <div class="section-divider"></div>
+    <p class="section-sub">Recent achievements, match recaps, and featured moments from SRC athletes.</p>
+
+    <div data-carousel data-autoplay="true" data-interval="6000" class="mt-2 highlights-carousel">
+      <div class="carousel-inner">
+        <div class="carousel-item" style="background-image:url('images/football.jpg')" aria-hidden="false">
+          <div class="slide-overlay"></div>
+          <div class="carousel-caption">
+            <h3>Intervarsity Cup — Match Recap</h3>
+            <p>Thrilling final with a last-minute winner by SRC striker.</p>
+            <a href="events.html" class="btn btn-primary">View Match Details</a>
+          </div>
+        </div>
+        <div class="carousel-item" style="background-image:url('images/training.jpg')" aria-hidden="true">
+          <div class="slide-overlay"></div>
+          <div class="carousel-caption">
+            <h3>Elite Training Session</h3>
+            <p>Strength & conditioning drills from our coach team.</p>
+            <a href="about.html#coaches" class="btn btn-outline">Meet the Coaches</a>
+          </div>
+        </div>
+        <div class="carousel-item" style="background-image:url('images/athlete.jpg')" aria-hidden="true">
+          <div class="slide-overlay"></div>
+          <div class="carousel-caption">
+            <h3>Athlete Spotlight</h3>
+            <p>Meet our rising star who scored 12 goals this season.</p>
+            <a href="blog.html" class="btn btn-primary">Read Story</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="carousel-controls">
+        <button data-carousel-button="prev" aria-label="Previous slide">‹</button>
+        <div class="carousel-dots" role="tablist" aria-label="Highlights pagination"></div>
+        <button data-carousel-button="next" aria-label="Next slide">›</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== TESTIMONIALS (fade) ===================== -->
+<section class="section section-card-bg" aria-labelledby="testimonials-title">
+  <div class="container">
+    <p class="section-title" id="testimonials-title">What Our Athletes Say</p>
+    <div class="section-divider"></div>
+    <p class="section-sub">Hear from our members about training, coaching, and community.</p>
+
+    <div data-carousel data-effect="fade" class="mt-2" style="height:180px;">
+      <div class="carousel-inner">
+        <div class="carousel-item active">
+          <div class="testimonial-card">
+            <p>"The coaching staff pushed me to reach levels I never thought possible — impressive support and structure."</p>
+            <div class="testimonial-author">— Ama Boateng, Football</div>
+          </div>
+        </div>
+        <div class="carousel-item">
+          <div class="testimonial-card">
+            <p>"Friendly environment and excellent facilities. I improved my technique within weeks."</p>
+            <div class="testimonial-author">— Kwame Mensah, Taekwondo</div>
+          </div>
+        </div>
+        <div class="carousel-item">
+          <div class="testimonial-card">
+            <p>"SRC helped me balance academics and sport — professional scheduling and caring coaches."</p>
+            <div class="testimonial-author">— Lydia Adjei, Gymnastics</div>
+          </div>
+        </div>
+      </div>
+      <div class="carousel-controls">
+        <button data-carousel-button="prev" aria-label="Previous testimonial">‹</button>
+        <button data-carousel-button="next" aria-label="Next testimonial">›</button>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- ===================== SPORTS GALLERY ===================== -->
+<section class="section section-dark" id="sports" aria-labelledby="sports-title">
+  <div class="container">
+    <p class="section-title" id="sports-title">Our Sports Programs</p>
+    <div class="section-divider"></div>
+    <p class="section-sub">World-class training across 10 disciplines — for every level, every ambition.</p>
+
+    <div class="sports-grid">
+
+      <!-- FOOTBALL -->
+      <article class="sport-card fade-up" tabindex="0" aria-label="Football program">
+        <div class="sport-card-inner">
+          <div class="sport-card-front">
+            <img src="https://images.unsplash.com/photo-1574629810360-7efbbe195018?auto=format&fit=crop&w=800&q=80" alt="Football" loading="lazy" />
+            <div class="sport-card-overlay"><span class="sport-card-title">⚽ Football</span></div>
+          </div>
+          <div class="sport-card-back">
+            <h4>The Beautiful Game</h4>
+            <p>Originating in 19th-century England, football is the world's most popular sport. It promotes cardiovascular health, team coordination, and strategic thinking.</p>
+          </div>
+        </div>
+      </article>
+
+      <!-- RUGBY -->
+      <article class="sport-card fade-up" tabindex="0" aria-label="Rugby program">
+        <div class="sport-card-inner">
+          <div class="sport-card-front">
+            <img src="https://images.unsplash.com/photo-1508098682722-e99c43a406b2?auto=format&fit=crop&w=800&q=80" alt="Rugby" loading="lazy" />
+            <div class="sport-card-overlay"><span class="sport-card-title">🏉 Rugby</span></div>
+          </div>
+          <div class="sport-card-back">
+            <h4>Strength & Integrity</h4>
+            <p>Born at Rugby School in 1823, this sport builds immense physical resilience and character through its values of respect, discipline, and passion.</p>
+          </div>
+        </div>
+      </article>
+
+      <!-- BALLET -->
+      <article class="sport-card fade-up" tabindex="0" aria-label="Ballet program">
+        <div class="sport-card-inner">
+          <div class="sport-card-front">
+            <img src="https://images.unsplash.com/photo-1508700929628-666bc8bd84ea?auto=format&fit=crop&w=800&q=80" alt="Ballet" loading="lazy" />
+            <div class="sport-card-overlay"><span class="sport-card-title">🩰 Ballet</span></div>
+          </div>
+          <div class="sport-card-back">
+            <h4>Artistic Discipline</h4>
+            <p>Rooted in the Italian Renaissance courts, Ballet is an athletic art form that develops extreme core strength, flexibility, and poise.</p>
+          </div>
+        </div>
+      </article>
+
+      <!-- TABLE TENNIS -->
+      <article class="sport-card fade-up" tabindex="0" aria-label="Table Tennis program">
+        <div class="sport-card-inner">
+          <div class="sport-card-front">
+            <img src="https://images.unsplash.com/photo-1534158914592-062992fbe900?auto=format&fit=crop&w=800&q=80" alt="Table Tennis" loading="lazy" />
+            <div class="sport-card-overlay"><span class="sport-card-title">🏓 Table Tennis</span></div>
+          </div>
+          <div class="sport-card-back">
+            <h4>Reflex & Focus</h4>
+            <p>First played in Victorian England as an after-dinner game, it is now an Olympic sport known for improving hand-eye coordination and mental alertness.</p>
+          </div>
+        </div>
+      </article>
+
+      <!-- GYMNASTICS -->
+      <article class="sport-card fade-up" tabindex="0" aria-label="Gymnastics program">
+        <div class="sport-card-inner">
+          <div class="sport-card-front">
+            <img src="https://images.unsplash.com/photo-1566491881712-361874328d3f?auto=format&fit=crop&w=800&q=80" alt="Gymnastics" loading="lazy" />
+            <div class="sport-card-overlay"><span class="sport-card-title">🤸 Gymnastics</span></div>
+          </div>
+          <div class="sport-card-back">
+            <h4>Precision & Agility</h4>
+            <p>Dating back to ancient Greek training for battle, modern gymnastics develops unmatched spatial awareness, balance, and explosive power.</p>
+          </div>
+        </div>
+      </article>
+
+      <!-- WRESTLING (new) -->
+      <article class="sport-card fade-up" tabindex="0" aria-label="Wrestling – new program">
+        <div class="sport-card-inner">
+          <div class="sport-card-front">
+            <img src="https://images.unsplash.com/photo-1555597673-b21d5c935865?auto=format&fit=crop&w=800&q=80" alt="Wrestling" loading="lazy" />
+            <div class="sport-card-overlay"><span class="sport-card-title">🤼 Wrestling</span></div>
+          </div>
+          <div class="sport-card-back">
+            <h4>Ancient Combat</h4>
+            <p>One of the oldest sports, featured in the original Olympics of 708 BC. It focuses on leverage, total-body strength, and tactical intelligence.</p>
+          </div>
+        </div>
+      </article>
+
+      <!-- TAEKWONDO (new) -->
+      <article class="sport-card fade-up" tabindex="0" aria-label="Taekwondo – new program">
+        <div class="sport-card-inner">
+          <div class="sport-card-front">
+            <img src="https://images.unsplash.com/photo-1552072092-2f9b111e031a?auto=format&fit=crop&w=800&q=80" alt="Taekwondo" loading="lazy" />
+            <div class="sport-card-overlay"><span class="sport-card-title">🥋 Taekwondo</span></div>
+          </div>
+          <div class="sport-card-back">
+            <h4>Way of the Foot</h4>
+            <p>Developed in Korea, Taekwondo emphasizes mental discipline alongside high, fast kicking techniques. It builds incredible speed and confidence.</p>
+          </div>
+        </div>
+      </article>
+
+      <!-- JUDO (new) -->
+      <article class="sport-card fade-up" tabindex="0" aria-label="Judo – new program">
+        <div class="sport-card-inner">
+          <div class="sport-card-front">
+            <img src="https://images.unsplash.com/photo-1511875704044-88484e50882d?auto=format&fit=crop&w=800&q=80" alt="Judo" loading="lazy" />
+            <div class="sport-card-overlay"><span class="sport-card-title">🥋 Judo</span></div>
+          </div>
+          <div class="sport-card-back">
+            <h4>The Gentle Way</h4>
+            <p>Created in Japan by Jigoro Kano, Judo uses an opponent's energy against them. It teaches maximum efficiency and mutual welfare for all practitioners.</p>
+          </div>
+        </div>
+      </article>
+
+      <!-- VOLLEYBALL (new) -->
+      <article class="sport-card fade-up" tabindex="0" aria-label="Volleyball – new program">
+        <div class="sport-card-inner">
+          <div class="sport-card-front">
+            <img src="https://images.unsplash.com/photo-1592656094267-764a45064577?auto=format&fit=crop&w=800&q=80" alt="Volleyball" loading="lazy" />
+            <div class="sport-card-overlay"><span class="sport-card-title">🏐 Volleyball</span></div>
+          </div>
+          <div class="sport-card-back">
+            <h4>Team Synergy</h4>
+            <p>Invented in 1895 as "Mintonette," Volleyball requires explosive power and constant communication, fostering a high level of team cooperation.</p>
+          </div>
+        </div>
+      </article>
+
+    </div><!-- /.sports-grid -->
+  </div>
+</section>
+
+<section class="section" aria-labelledby="sports-details-title">
+  <div class="container">
+    <p class="section-title" id="sports-details-title">Sports Discipline Highlights</p>
+    <div class="section-divider"></div>
+    <p class="section-sub">Explore what each SRC sport develops — from speed and strategy to strength and recovery.</p>
+    <div class="sports-detail-grid fade-up">
+      <article class="sport-detail-card">
+        <h4>Football</h4>
+        <p>Focuses on technical ball control, tactical awareness, aerobic fitness, and team coordination for both pitch players and goalkeepers.</p>
+      </article>
+      <article class="sport-detail-card">
+        <h4>Rugby</h4>
+        <p>Builds powerful contact skills, endurance, spatial positioning, and leadership across attack and defence.</p>
+      </article>
+      <article class="sport-detail-card">
+        <h4>Table Tennis</h4>
+        <p>Sharpens reflexes, hand-eye coordination, concentration, and fast decision-making in short-burst competition.</p>
+      </article>
+      <article class="sport-detail-card">
+        <h4>Wrestling</h4>
+        <p>Teaches leverage, balance, explosive strength, and strategic grappling with an emphasis on safe technique.</p>
+      </article>
+      <article class="sport-detail-card">
+        <h4>Taekwondo</h4>
+        <p>Develops speed, flexibility, discipline, kicking power, and the mental focus required for martial arts excellence.</p>
+      </article>
+      <article class="sport-detail-card">
+        <h4>Judo</h4>
+        <p>Emphasizes efficient movement, partner control, falling safely, and competition-ready throwing techniques.</p>
+      </article>
+      <article class="sport-detail-card">
+        <h4>Volleyball</h4>
+        <p>Strengthens explosive jumping, timing, communication, and reactive team play in fast-paced rally sports.</p>
+      </article>
+      <article class="sport-detail-card">
+        <h4>Gymnastics</h4>
+        <p>Builds flexibility, core power, balance and precision through floor, beam, vault, and apparatus training.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== FOOTBALL VIDEO FEATURE ===================== -->
+<section class="section section-card-bg" aria-labelledby="videos-title">
+  <div class="container">
+    <p class="section-title" id="videos-title">Watch Our Sports in Action</p>
+    <div class="section-divider"></div>
+    <p class="section-sub">Real match footage and training highlights from each discipline.</p>
+
+    <div class="video-grid">
+
+      <!-- FOOTBALL HIGHLIGHTS EMBED -->
+      <div class="video-card fade-up">
+        <div class="video-wrapper video-embed">
+          <iframe
+            src="https://www.youtube.com/embed/Qd3vYRGaHgk?rel=0&modestbranding=1"
+            title="African Football Highlights"
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+            allowfullscreen
+            loading="lazy">
+          </iframe>
+        </div>
+        <div class="video-card-info">
+          <span class="video-tag">Football</span>
+          <h3>African Football Highlights</h3>
+          <p>Match-winning plays, powerful goals, and elite skill from across the continent.</p>
+        </div>
+      </div>
+
+      <!-- RUGBY HIGHLIGHTS EMBED -->
+      <div class="video-card fade-up">
+        <div class="video-wrapper video-embed">
+          <iframe
+            src="https://www.youtube.com/embed/6QlA0jjxhaY?rel=0&modestbranding=1"
+            title="Rugby Highlights"
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+            allowfullscreen
+            loading="lazy">
+          </iframe>
+        </div>
+        <div class="video-card-info">
+          <span class="video-tag">Rugby</span>
+          <h3>Rugby Highlights</h3>
+          <p>High-impact plays, strong tackles, and championship intensity from elite rugby action.</p>
+        </div>
+      </div>
+
+      <!-- TABLE TENNIS VIDEO -->
+      <div class="video-card fade-up">
+        <div class="video-wrapper video-embed">
+          <iframe
+            src="https://www.youtube.com/embed/zdqa7eHZmF0?rel=0&modestbranding=1"
+            title="Table Tennis Olympic Rallies"
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+            allowfullscreen
+            loading="lazy">
+          </iframe>
+        </div>
+        <div class="video-card-info">
+          <span class="video-tag">Table Tennis</span>
+          <h3>Olympic Table Tennis Rallies</h3>
+          <p>Lightning reflexes and breathtaking exchanges from the world's best.</p>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ===================== EMBEDDED MEDIA (Sports News) ===================== -->
+<section class="section section-dark" aria-labelledby="media-title">
+  <div class="container">
+    <p class="section-title" id="media-title">Latest Sports Media</p>
+    <div class="section-divider"></div>
+    <p class="section-sub">Stay up-to-date with Olympic sports and international competitions.</p>
+
+    <div class="video-grid">
+      <div class="video-card fade-up">
+        <div class="video-wrapper video-embed">
+          <iframe
+            src="https://www.youtube.com/embed/lHp704JTsIo?rel=0&modestbranding=1"
+            title="Paris 2024 Olympics Highlights"
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+            allowfullscreen
+            loading="lazy">
+          </iframe>
+        </div>
+        <div class="video-card-info">
+          <span class="video-tag">Olympics</span>
+          <h3>Paris 2024 Olympics Highlights</h3>
+          <p>Unforgettable moments from the Paris 2024 Summer Olympic Games.</p>
+        </div>
+      </div>
+
+      <div class="video-card fade-up">
+        <div class="video-wrapper video-embed">
+          <iframe src="https://www.youtube.com/embed/MHhIgOvPnCE?rel=0&modestbranding=1" title="SRC Academy match preview" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+        </div>
+        <div class="video-card-info">
+          <span class="video-tag">Embedded</span>
+          <h3>Championship Preview</h3>
+          <p>Expert analysis and predictions for the upcoming SRC Football Championship.</p>
+        </div>
+      </div>
+
+      <div class="video-card fade-up">
+        <div class="video-wrapper video-embed">
+          <iframe
+            src="https://www.youtube.com/embed/KxmPyyzKg4s?rel=0&modestbranding=1"
+            title="Training session highlight"
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+            allowfullscreen
+            loading="lazy">
+          </iframe>
+        </div>
+        <div class="video-card-info">
+          <span class="video-tag">Training</span>
+          <h3>Academy Training Highlight</h3>
+          <p>Watch SRC Sports Academy athletes in a full training session.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== CTA ===================== -->
+<section class="section section-card-bg" style="text-align:center;" aria-labelledby="cta-title">
+  <div class="container">
+    <h2 id="cta-title" class="text-gold">Ready to Begin Your Journey?</h2>
+    <div class="section-divider"></div>
+    <p class="text-muted" style="max-width:500px;margin:0 auto 2rem;">Join hundreds of athletes already training at Pentecost University's premier sports facility. Register today.</p>
+    <div style="display:flex;gap:1rem;justify-content:center;flex-wrap:wrap;">
+      <a href="register.html" class="btn btn-primary">📝 Register Now</a>
+      <a href="book.html" class="btn btn-outline">📌 Book a Session</a>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- ===================== FOOTER ===================== -->
+<footer role="contentinfo">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <div class="footer-logo">⚡ SRC SPORTS</div>
+        <p>SRC Sports Academy is a Pentecost University initiative promoting excellence in sport, community, and character development.</p>
+        <div class="social-links" aria-label="Social media links">
+          <a href="#" class="social-link" aria-label="Facebook">f</a>
+          <a href="#" class="social-link" aria-label="Twitter / X">𝕏</a>
+          <a href="#" class="social-link" aria-label="Instagram">📷</a>
+          <a href="#" class="social-link" aria-label="YouTube">▶</a>
+        </div>
+      </div>
+
+      <div class="footer-col">
+        <h4>Quick Links</h4>
+        <a href="index.html">Home</a>
+        <a href="about.html">About Us</a>
+        <a href="activities.html">New Activities</a>
+        <a href="events.html">Events</a>
+        <a href="blog.html">Blog</a>
+      </div>
+
+      <div class="footer-col">
+        <h4>Sports</h4>
+        <a href="index.html#sports">Football</a>
+        <a href="index.html#sports">Rugby</a>
+        <a href="activities.html">Wrestling</a>
+        <a href="activities.html">Taekwondo</a>
+        <a href="activities.html">Judo</a>
+        <a href="activities.html">Volleyball</a>
+      </div>
+
+      <div class="footer-col">
+        <h4>Get Involved</h4>
+        <a href="register.html">Register</a>
+        <a href="book.html">Book Online</a>
+        <a href="register.html#newsletter">Newsletter</a>
+        <a href="about.html#contact">Contact</a>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <p>&copy; 2026 SRC Sports Academy — Pentecost University. All rights reserved.</p>
+      <p>Images sourced from <a href="https://commons.wikimedia.org" target="_blank" rel="noopener">Wikimedia Commons</a> (CC licensed). Videos via YouTube.</p>
+    </div>
+  </div>
+</footer>
+
+<button class="scroll-top" aria-label="Scroll to top">▲</button>
+
+</body>
+</html>

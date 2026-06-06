@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="SRC Sports Academy Blog – latest news, sports updates, coach insights, and academy announcements." />
+  <title>Blog | SRC Sports Academy</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;600;700&family=Open+Sans:wght@400;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js" defer></script>
+  <script src="js/main.js" defer></script>
+</head>
+<body>
+
+<!-- PRELOADER -->
+<div id="preloader">
+  <video autoplay muted loop playsinline class="preloader-video">
+    <source src="https://assets.mixkit.co/videos/preview/mixkit-athlete-running-on-a-track-at-dusk-24340-large.mp4" type="video/mp4">
+  </video>
+  <div class="preloader-content">
+    <div class="nav-logo" style="font-size: 2rem;">⚡ SRC <span>SPORTS</span></div>
+    <p style="color: var(--primary); letter-spacing: 5px; margin-top: 1rem;">LOADING EXCELLENCE...</p>
+  </div>
+</div>
+
+<a href="#main-content" class="skip-link">Skip to main content</a>
+<div class="visitor-counter" role="status" aria-live="polite">
+  🏆 You are visitor <span id="visitor-count">1,248</span> to SRC Sports Academy
+</div>
+
+<nav id="navbar" role="navigation" aria-label="Main navigation">
+  <div class="nav-container">
+    <a href="index.html" class="nav-logo">
+      <div class="nav-logo-icon" aria-hidden="true">⚡</div>
+      SRC <span>SPORTS</span>
+    </a>
+    <ul class="nav-links" role="list">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="activities.html">Activities</a></li>
+      <li><a href="events.html">Events</a></li>
+      <li><a href="blog.html" class="active">Blog</a></li>
+      <li><a href="register.html">Register</a></li>
+      <li><a href="book.html" class="nav-book-btn">Book Now</a></li>
+    </ul>
+    <div class="search-wrap nav-search" role="search">
+      <input type="search" id="search-input" placeholder="Search…" aria-label="Search" autocomplete="off" />
+      <button type="button" aria-label="Submit search">🔍</button>
+      <div id="search-results" role="listbox"></div>
+    </div>
+    <button class="hamburger" aria-label="Open navigation menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+  <nav class="mobile-nav" aria-label="Mobile navigation">
+    <a href="index.html">🏠 Home</a>
+    <a href="about.html">ℹ️ About</a>
+    <a href="activities.html">🥊 Activities</a>
+    <a href="events.html">📅 Events</a>
+    <a href="blog.html" class="active">📰 Blog</a>
+    <a href="register.html">📝 Register</a>
+    <a href="book.html" class="nav-book-btn">📌 Book Now</a>
+  </nav>
+</nav>
+
+<main id="main-content">
+
+<section class="page-hero" style="position:relative;overflow:hidden;min-height:60vh;">
+  <div class="hero-video-wrap" aria-hidden="true">
+    <video autoplay muted loop playsinline poster="https://images.unsplash.com/photo-1574629810360-7efbbe195018?auto=format&fit=crop&w=1200&q=80">
+      <source src="https://assets.mixkit.co/videos/preview/mixkit-athlete-running-on-a-track-at-dusk-24340-large.mp4" type="video/mp4">
+    </video>
+  </div>
+  <div class="hero-overlay" aria-hidden="true" style="background: rgba(10,10,26,0.8);"></div>
+  <div class="hero-content" style="margin: 0 auto; text-align: center;">
+    <p class="breadcrumb"><a href="index.html">Home</a> › Blog</p>
+    <h1 class="text-gold">Academy Blog</h1>
+    <p>News, updates, coach insights, and stories from SRC Sports Academy.</p>
+  </div>
+</section>
+
+<section class="section section-card-bg" aria-labelledby="blog-video-title">
+  <div class="container">
+    <p class="section-title" id="blog-video-title">Featured Video</p>
+    <div class="section-divider"></div>
+    <div class="video-grid">
+      <div class="video-card fade-up">
+        <div class="video-wrapper video-embed">
+          <iframe
+            src="https://www.youtube.com/embed/zdqa7eHZmF0?rel=0&modestbranding=1"
+            title="SRC Sports Academy featured video"
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+            allowfullscreen
+            loading="lazy">
+          </iframe>
+        </div>
+        <div class="video-card-info">
+          <span class="video-tag">Academy Video</span>
+          <h3>Inside SRC Sports Academy</h3>
+          <p>Explore our training culture, athlete stories, and academy milestones in one short video.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FEATURED POST -->
+<section class="section section-dark" aria-labelledby="featured-title">
+  <div class="container">
+    <p class="section-title" id="featured-title">Featured Post</p>
+    <div class="section-divider"></div>
+
+    <article style="display:grid;grid-template-columns:1.2fr 1fr;gap:2.5rem;align-items:center;background:var(--bg-card);border:1px solid var(--border);border-radius:16px;overflow:hidden;margin-bottom:3rem;" class="fade-up">
+      <div class="carousel" id="blog-carousel" style="height: 360px;">
+        <div class="carousel-inner">
+          <div class="carousel-item">
+            <img src="https://images.unsplash.com/photo-1552072092-2f9b111e031a?auto=format&fit=crop&w=1200&q=80" 
+                 alt="Taekwondo athletes in a championship match" loading="lazy" />
+          </div>
+          <div class="carousel-item">
+            <img src="https://images.unsplash.com/photo-1574629810360-7efbbe195018?auto=format&fit=crop&w=1200&q=80" 
+                 alt="Football players in match action" loading="lazy" />
+          </div>
+          <div class="carousel-item">
+            <img src="https://images.unsplash.com/photo-1508098682722-e99c43a406b2?auto=format&fit=crop&w=1200&q=80" 
+                 alt="Rugby athletes during a try" loading="lazy" />
+          </div>
+        </div>
+        <button class="carousel-control prev" aria-label="Previous slide">‹</button>
+        <button class="carousel-control next" aria-label="Next slide">›</button>
+      </div>
+      <div style="padding:2rem;">
+        <span class="blog-tag">Academy News</span>
+        <h2 style="font-size:1.4rem;margin-bottom:1rem;color:var(--text-light);">SRC Launches Four New Sports for 2026 Semester</h2>
+        <p style="color:var(--text-muted);font-size:0.9rem;line-height:1.8;margin-bottom:1.2rem;">The Student Representative Council has officially announced the expansion of SRC Sports Academy with four new Olympic disciplines — Wrestling, Taekwondo, Judo, and Volleyball. Registration is now open to all university students and community members.</p>
+        <p style="font-size:0.8rem;color:var(--text-muted);">📅 May 5, 2026 &nbsp;|&nbsp; 👤 SRC Communications</p>
+        <a href="activities.html" class="read-more mt-1" style="display:inline-flex;margin-top:1rem;">Read Full Story →</a>
+      </div>
+    </article>
+  </div>
+</section>
+
+<section class="section section-dark" aria-labelledby="spotlight-title">
+  <div class="container">
+    <p class="section-title" id="spotlight-title">Sport Spotlight</p>
+    <div class="section-divider"></div>
+    <p class="section-sub">Key details on the sports shaping SRC's academy experience this year.</p>
+    <div class="spotlight-grid fade-up">
+      <article class="spotlight-card">
+        <h4>Football</h4>
+        <p>From skills training to match-day support, our football program develops both athleticism and game intelligence.</p>
+      </article>
+      <article class="spotlight-card">
+        <h4>Wrestling</h4>
+        <p>Strength-based sessions and competition preparation for all levels, with a focus on safe, effective technique.</p>
+      </article>
+      <article class="spotlight-card">
+        <h4>Volleyball</h4>
+        <p>Team drills, tactical systems, and serving/shooting work make this program one of our fastest-growing offerings.</p>
+      </article>
+      <article class="spotlight-card">
+        <h4>Gymnastics</h4>
+        <p>Precision training for balance, power and artistry, with dedicated classes for floor, beam and vault.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- BLOG POSTS GRID -->
+<section class="section section-card-bg" aria-labelledby="blog-posts-title">
+  <div class="container">
+    <p class="section-title" id="blog-posts-title">Latest Posts</p>
+    <div class="section-divider"></div>
+    <p class="section-sub">Stay informed with our latest sports news and academy announcements.</p>
+
+    <div class="blog-grid">
+
+      <article class="blog-card fade-up">
+        <!-- Original image was duplicated, using the Unsplash one -->
+        <!-- <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/Football_players_in_a_match.jpg/640px-Football_players_in_a_match.jpg" alt="Football match in progress" loading="lazy" /> -->
+        <img src="https://images.unsplash.com/photo-1574629810360-7efbbe195018?auto=format&fit=crop&w=600&q=80"
+             alt="Intense football match action" loading="lazy" />
+        <div class="blog-card-body">
+          <span class="blog-tag">Football</span>
+          <h3>SRC Football Team Advances to Regional Finals</h3>
+          <p>Our university football squad secured a stunning 3-1 victory in the quarter-finals, booking their place in the West African University Sports Federation regional finals.</p>
+          <div class="blog-meta">📅 April 28, 2026 &nbsp;|&nbsp; 👤 Coach Mensah</div>
+          <a href="#" class="read-more mt-1">Read More →</a>
+        </div>
+      </article>
+
+      <article class="blog-card fade-up">
+        <!-- Original image was duplicated, using the Unsplash one -->
+        <!-- <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/8a/Wrestling_at_the_2020_Summer_Olympics_-_Men%27s_freestyle_65_kg_-_Match_09.jpg/640px-Wrestling_at_the_2020_Summer_Olympics_-_Men%27s_freestyle_65_kg_-_Match_09.jpg" alt="Wrestling freestyle competition" loading="lazy" /> -->
+        <img src="https://images.unsplash.com/photo-1599058917233-358352d398f5?auto=format&fit=crop&w=600&q=80"
+             alt="Wrestling practice session" loading="lazy" />
+        <div class="blog-card-body">
+          <span class="blog-tag">Wrestling</span>
+          <h3>Wrestling Training Programme: Everything You Need to Know</h3>
+          <p>Our head wrestling coach breaks down the new training schedule, equipment requirements, and what beginners can expect in their first month on the mat.</p>
+          <div class="blog-meta">📅 April 20, 2026 &nbsp;|&nbsp; 👤 Coach Asante</div>
+          <a href="#" class="read-more mt-1">Read More →</a>
+        </div>
+      </article>
+
+      <article class="blog-card fade-up">
+        <!-- Original image was duplicated, using the Unsplash one -->
+        <!-- <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/cf/Judo_at_the_2020_Summer_Olympics_-_Women%27s_78_kg%2C_Final.jpg/640px-Judo_at_the_2020_Summer_Olympics_-_Women%27s_78_kg%2C_Final.jpg" alt="Judo final at the Olympics" loading="lazy" /> -->
+        <img src="https://images.unsplash.com/photo-1517486808906-6ca8b3f04846?auto=format&fit=crop&w=600&q=80"
+             alt="Students interacting at a sports social" loading="lazy" />
+        <div class="blog-card-body">
+          <span class="blog-tag">Community</span>
+          <h3>Athlete Social: Building the SRC Sports Community</h3>
+          <p>Join us this Friday for a social mixer at the Sports Hall. Meet the coaches, find training partners, and grab your official Academy gear.</p>
+          <div class="blog-meta">📅 May 12, 2026 &nbsp;|&nbsp; 👤 Community Outreach</div>
+          <a href="#" class="read-more mt-1">Join the Event →</a>
+        </div>
+      </article>
+
+      <article class="blog-card fade-up">
+        <img src="https://images.unsplash.com/photo-1511875704044-88484e50882d?auto=format&fit=crop&w=600&q=80"
+             alt="Judo match technique" loading="lazy" />
+        <div class="blog-card-body">
+          <span class="blog-tag">Judo</span>
+          <h3>The Philosophy of Judo: More Than Just a Sport</h3>
+          <p>Our Judo programme director explores the deep values embedded in Judo — discipline, mutual respect, and the pursuit of maximum efficiency in all endeavours.</p>
+          <div class="blog-meta">📅 April 14, 2026 &nbsp;|&nbsp; 👤 Coach Ofori</div>
+          <a href="#" class="read-more mt-1">Read More →</a>
+        </div>
+      </article>
+
+      <article class="blog-card fade-up">
+        <!-- Original image was duplicated, using the Unsplash one -->
+        <!-- <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/7e/Volleyball_at_the_2020_Summer_Olympics_-_Women%27s_tournament_-_Dominican_Republic_vs_Serbia.jpg/640px-Volleyball_at_the_2020_Summer_Olympics_-_Women%27s_tournament_-_Dominican_Republic_vs_Serbia.jpg" alt="Volleyball women's Olympic match" loading="lazy" /> -->
+        <img src="https://images.unsplash.com/photo-1592656094267-764a45064577?auto=format&fit=crop&w=600&q=80" alt="Volleyball women's Olympic match" loading="lazy" />
+        <div class="blog-card-body">
+          <span class="blog-tag">Volleyball</span>
+          <h3>Volleyball for All: Why This Sport Belongs on Every Campus</h3>
+          <p>Sports science research confirms volleyball offers unique physical and social benefits. Learn why the SRC made it a flagship new sport for the 2026 academic year.</p>
+          <div class="blog-meta">📅 April 8, 2026 &nbsp;|&nbsp; 👤 SRC Sports Committee</div>
+          <a href="#" class="read-more mt-1">Read More →</a>
+        </div>
+      </article>
+
+      <article class="blog-card fade-up">
+        <!-- Original image was duplicated, using the Unsplash one -->
+        <!-- <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/3b/Ireland_vs_USA_in_Rugby_World_Cup_2011.jpg/640px-Ireland_vs_USA_in_Rugby_World_Cup_2011.jpg" alt="Rugby World Cup match" loading="lazy" /> -->
+        <img src="https://images.unsplash.com/photo-1508098682722-e99c43a406b2?auto=format&fit=crop&w=600&q=80" alt="Rugby World Cup match" loading="lazy" />
+        <div class="blog-card-body">
+          <span class="blog-tag">Rugby</span>
+          <h3>Rugby 7s Tournament: PU Takes Home Silver</h3>
+          <p>Pentecost University's Rugby 7s team put in a heroic performance at the Greater Accra Inter-University Tournament, claiming the silver medal after a nail-biting final.</p>
+          <div class="blog-meta">📅 March 30, 2026 &nbsp;|&nbsp; 👤 Athletics Department</div>
+          <a href="#" class="read-more mt-1">Read More →</a>
+        </div>
+      </article>
+
+      <article class="blog-card fade-up">
+        <!-- Original image was duplicated, using the Unsplash one -->
+        <!-- <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/14/Table_tennis_at_the_2012_Summer_Olympics_-_men%27s_team%2C_China_vs_South_Korea_%281%29.jpg/640px-Table_tennis_at_the_2012_Summer_Olympics_-_men%27s_team%2C_China_vs_South_Korea_%281%29.jpg" alt="Olympic table tennis match" loading="lazy" /> -->
+        <img src="https://images.unsplash.com/photo-1534158914592-062992fbe900?auto=format&fit=crop&w=600&q=80" alt="Olympic table tennis match" loading="lazy" />
+        <div class="blog-card-body">
+          <span class="blog-tag">Table Tennis</span>
+          <h3>PU Table Tennis Club Opens New Training Suite</h3>
+          <p>Thanks to community sponsorship, the Table Tennis programme now boasts a dedicated 8-table training suite with professional-grade equipment and lighting.</p>
+          <div class="blog-meta">📅 March 22, 2026 &nbsp;|&nbsp; 👤 SRC President</div>
+          <a href="#" class="read-more mt-1">Read More →</a>
+        </div>
+      </article>
+
+    </div><!-- /.blog-grid -->
+  </div>
+</section>
+
+<!-- NEWSLETTER IN BLOG -->
+<section class="section section-dark" style="text-align:center;">
+  <div class="container">
+    <h2 class="text-gold">Never Miss an Update</h2>
+    <div class="section-divider"></div>
+    <p class="text-muted" style="max-width:440px;margin:0 auto 2rem;">Subscribe to the SRC Sports Academy newsletter for the latest match results, event announcements, and training tips.</p>
+    <a href="register.html#newsletter" class="btn btn-primary">📬 Subscribe to Newsletter</a>
+  </div>
+</section>
+
+</main>
+
+<footer role="contentinfo">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <div class="footer-logo">⚡ SRC SPORTS</div>
+        <p>SRC Sports Academy — Pentecost University's premier sports development platform.</p>
+        <div class="social-links">
+          <a href="#" class="social-link" aria-label="Facebook">f</a>
+          <a href="#" class="social-link" aria-label="Twitter">𝕏</a>
+          <a href="#" class="social-link" aria-label="Instagram">📷</a>
+          <a href="#" class="social-link" aria-label="YouTube">▶</a>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h4>Quick Links</h4>
+        <a href="index.html">Home</a>
+        <a href="about.html">About Us</a>
+        <a href="activities.html">New Activities</a>
+        <a href="events.html">Events</a>
+      </div>
+      <div class="footer-col">
+        <h4>Categories</h4>
+        <a href="#">Football</a>
+        <a href="#">Rugby</a>
+        <a href="#">Academy News</a>
+        <a href="#">Community</a>
+      </div>
+      <div class="footer-col">
+        <h4>Get Involved</h4>
+        <a href="register.html">Register</a>
+        <a href="book.html">Book Online</a>
+        <a href="register.html#newsletter">Newsletter</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2026 SRC Sports Academy — Pentecost University.</p>
+      <p>Images: <a href="https://commons.wikimedia.org" target="_blank" rel="noopener">Wikimedia Commons</a> (CC licensed).</p>
+    </div>
+  </div>
+</footer>
+
+<button class="scroll-top" aria-label="Scroll to top">▲</button>
+
+</body>
+</html>

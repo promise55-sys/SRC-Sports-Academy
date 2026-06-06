@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" role="img" aria-labelledby="logoTitle logoDesc">
+  <title id="logoTitle">Pentecost University Sports Academy Logo</title>
+  <desc id="logoDesc">A stylized shield logo with sports and university lettering.</desc>
+  <defs>
+    <linearGradient id="grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#d4a017" />
+      <stop offset="100%" stop-color="#f2c94c" />
+    </linearGradient>
+  </defs>
+  <rect x="0" y="0" width="240" height="240" rx="42" fill="#0a0a1a" />
+  <path d="M60 40 L180 40 L180 140 Q180 180 120 200 Q60 180 60 140 Z" fill="url(#grad)" stroke="#fff" stroke-width="8" />
+  <path d="M85 65 L155 65 L155 115 L85 115 Z" fill="#0a0a1a" />
+  <text x="120" y="108" text-anchor="middle" font-family="Oswald, sans-serif" font-size="40" fill="#fff" letter-spacing="1">PU</text>
+  <text x="120" y="180" text-anchor="middle" font-family="Open Sans, sans-serif" font-size="18" fill="#f0f0f0">SRC Sports</text>
+</svg>

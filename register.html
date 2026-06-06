@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Register with SRC Sports Academy – create your athlete profile and subscribe to our newsletter." />
+  <title>Register | SRC Sports Academy</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;600;700&family=Open+Sans:wght@400;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js" defer></script>
+  <script src="js/main.js" defer></script>
+</head>
+<body>
+
+<!-- PRELOADER -->
+<div id="preloader">
+  <video autoplay muted loop playsinline class="preloader-video">
+    <source src="https://assets.mixkit.co/videos/preview/mixkit-athlete-running-on-a-track-at-dusk-24340-large.mp4" type="video/mp4">
+  </video>
+  <div class="preloader-content">
+    <div class="nav-logo" style="font-size: 2rem;">⚡ SRC <span>SPORTS</span></div>
+    <p style="color: var(--primary); letter-spacing: 5px; margin-top: 1rem;">LOADING EXCELLENCE...</p>
+  </div>
+</div>
+
+<a href="#main-content" class="skip-link">Skip to main content</a>
+<div class="visitor-counter" role="status" aria-live="polite">
+  🏆 You are visitor <span id="visitor-count">1,248</span> to SRC Sports Academy
+</div>
+
+<nav id="navbar" role="navigation" aria-label="Main navigation">
+  <div class="nav-container">
+    <a href="index.html" class="nav-logo">
+      <div class="nav-logo-icon" aria-hidden="true">⚡</div>
+      SRC <span>SPORTS</span>
+    </a>
+    <ul class="nav-links" role="list">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="activities.html">Activities</a></li>
+      <li><a href="events.html">Events</a></li>
+      <li><a href="blog.html">Blog</a></li>
+      <li><a href="register.html" class="active">Register</a></li>
+      <li><a href="book.html" class="nav-book-btn">Book Now</a></li>
+    </ul>
+    <div class="search-wrap nav-search" role="search">
+      <input type="search" id="search-input" placeholder="Search…" aria-label="Search" autocomplete="off" />
+      <button type="button" aria-label="Submit search">🔍</button>
+      <div id="search-results" role="listbox"></div>
+    </div>
+    <button class="hamburger" aria-label="Open navigation menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+  <nav class="mobile-nav" aria-label="Mobile navigation">
+    <a href="index.html">🏠 Home</a>
+    <a href="about.html">ℹ️ About</a>
+    <a href="activities.html">🥊 Activities</a>
+    <a href="events.html">📅 Events</a>
+    <a href="blog.html">📰 Blog</a>
+    <a href="register.html" class="active">📝 Register</a>
+    <a href="book.html" class="nav-book-btn">📌 Book Now</a>
+  </nav>
+</nav>
+
+<main id="main-content">
+
+<section class="page-hero" style="min-height: 60vh;">
+  <div class="hero-video-wrap" aria-hidden="true">
+    <video autoplay muted loop playsinline poster="https://images.unsplash.com/photo-1517649763962-0c623066013b?auto=format&fit=crop&w=1200&q=80">
+      <source src="https://assets.mixkit.co/videos/preview/mixkit-athlete-running-on-a-track-at-dusk-24340-large.mp4" type="video/mp4" />
+    </video>
+  </div>
+  <div class="hero-overlay" aria-hidden="true" style="background: rgba(10,10,26,0.85);"></div>
+  <div class="hero-content" style="margin: 0 auto; text-align: center;">
+    <p class="breadcrumb"><a href="index.html">Home</a> › Register</p>
+    <h1 class="text-gold">Join SRC Sports Academy</h1>
+    <p>Create your athlete profile, unlock bookings, and get the latest event news from SRC Sports.</p>
+  </div>
+</section>
+
+<!-- REGISTRATION FORM -->
+<section class="section section-dark">
+  <div class="container">
+
+    <!-- Success message (hidden by default) -->
+    <div id="form-success" class="hidden" style="display:none;background:rgba(34,197,94,0.1);border:1px solid #22c55e;border-radius:12px;padding:2rem;text-align:center;max-width:640px;margin:0 auto 2rem;" role="alert" aria-live="polite">
+      <div style="font-size:2.5rem;margin-bottom:0.5rem;">✅</div>
+      <h3 style="color:#22c55e;margin-bottom:0.5rem;">Registration Successful!</h3>
+      <p style="color:var(--text-muted);">Welcome to SRC Sports Academy! Check your email for a confirmation link. You can now <a href="book.html">book your first session</a>.</p>
+    </div>
+
+    <div class="form-wrapper fade-up" id="reg-form-wrap">
+      <h2 style="margin-bottom:0.3rem;">Create Your Account</h2>
+      <p style="color:var(--text-muted);font-size:0.88rem;margin-bottom:2rem;">Fields marked <span style="color:var(--accent);">*</span> are required.</p>
+
+      <form id="reg-form" novalidate aria-label="Registration form">
+
+        <div class="form-row">
+          <div class="form-group">
+            <label for="fname">First Name <span class="required" aria-hidden="true">*</span></label>
+            <input type="text" id="fname" name="fname" placeholder="e.g. Kwame" required aria-required="true" autocomplete="given-name" />
+            <span class="error-msg" role="alert">Please enter your first name.</span>
+          </div>
+          <div class="form-group">
+            <label for="lname">Last Name <span class="required" aria-hidden="true">*</span></label>
+            <input type="text" id="lname" name="lname" placeholder="e.g. Asante" required aria-required="true" autocomplete="family-name" />
+            <span class="error-msg" role="alert">Please enter your last name.</span>
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label for="email">Email Address <span class="required" aria-hidden="true">*</span></label>
+          <input type="email" id="email" name="email" placeholder="you@email.com" required aria-required="true" autocomplete="email" />
+          <span class="error-msg" role="alert">Please enter a valid email address.</span>
+        </div>
+
+        <div class="form-group">
+          <label for="phone">Phone Number <span class="required" aria-hidden="true">*</span></label>
+          <input type="tel" id="phone" name="phone" placeholder="+233 XX XXX XXXX" required aria-required="true" autocomplete="tel" />
+          <span class="error-msg" role="alert">Please enter your phone number.</span>
+        </div>
+
+        <div class="form-row">
+          <div class="form-group">
+            <label for="dob">Date of Birth <span class="required" aria-hidden="true">*</span></label>
+            <input type="date" id="dob" name="dob" required aria-required="true" />
+            <span class="error-msg" role="alert">Please enter your date of birth.</span>
+          </div>
+          <div class="form-group">
+            <label for="gender">Gender</label>
+            <select id="gender" name="gender">
+              <option value="">Prefer not to say</option>
+              <option value="male">Male</option>
+              <option value="female">Female</option>
+              <option value="other">Other</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label for="student-id">Student ID (if applicable)</label>
+          <input type="text" id="student-id" name="student-id" placeholder="e.g. PU/2024/0001" autocomplete="off" />
+        </div>
+
+        <div class="form-group">
+          <label for="sport">Primary Sport of Interest <span class="required" aria-hidden="true">*</span></label>
+          <select id="sport" name="sport" required aria-required="true">
+            <option value="">-- Select a sport --</option>
+            <option value="football">Football</option>
+            <option value="rugby">Rugby</option>
+            <option value="ballet">Ballet</option>
+            <option value="table-tennis">Table Tennis</option>
+            <option value="handball">Handball</option>
+            <option value="gymnastics">Gymnastics</option>
+            <option value="wrestling">Wrestling (NEW)</option>
+            <option value="taekwondo">Taekwondo (NEW)</option>
+            <option value="judo">Judo (NEW)</option>
+            <option value="volleyball">Volleyball (NEW)</option>
+          </select>
+          <span class="error-msg" role="alert">Please select a sport.</span>
+        </div>
+
+        <div class="form-group">
+          <label for="experience">Experience Level</label>
+          <select id="experience" name="experience">
+            <option value="beginner">Beginner – No prior experience</option>
+            <option value="intermediate">Intermediate – Some experience</option>
+            <option value="advanced">Advanced – Competitive athlete</option>
+          </select>
+        </div>
+
+        <!-- Newsletter opt-in -->
+        <div class="form-group" id="newsletter" style="background:rgba(212,160,23,0.06);border:1px solid var(--border);border-radius:8px;padding:1.2rem;">
+          <label class="form-check">
+            <input type="checkbox" name="newsletter" id="newsletter-check" checked />
+            <span>📬 Subscribe to the SRC Sports Academy newsletter for match results, events, and training tips.</span>
+          </label>
+        </div>
+
+        <!-- CAPTCHA -->
+        <div class="form-group">
+          <div class="captcha-box" role="group" aria-labelledby="captcha-label">
+            <label class="form-check" id="captcha-label">
+              <input type="checkbox" id="captcha-check" required aria-required="true" />
+              <span class="captcha-label">I am not a robot 🤖</span>
+            </label>
+            <button type="button" class="captcha-refresh" aria-label="Refresh CAPTCHA" style="background:rgba(255,255,255,0.05);border:1px solid var(--border);color:var(--primary);padding:0.4rem 0.8rem;border-radius:6px;cursor:pointer;font-size:0.8rem;margin-left:auto;">🔄 Refresh</button>
+          </div>
+        </div>
+
+        <button type="submit" class="btn btn-primary" style="width:100%;justify-content:center;" aria-label="Submit registration form">
+          Create My Account →
+        </button>
+
+        <p style="text-align:center;font-size:0.82rem;color:var(--text-muted);margin-top:1rem;">
+          Already registered? <a href="book.html">Book a session here</a>
+        </p>
+
+      </form>
+    </div>
+
+  </div>
+</section>
+
+<!-- WHY REGISTER -->
+<section class="section section-card-bg" aria-labelledby="why-register">
+  <div class="container" style="text-align:center;">
+    <p class="section-title" id="why-register">Why Register?</p>
+    <div class="section-divider"></div>
+    <p class="section-sub">Registering gives you access to SRC's full range of sports, training schedules, and event invites.</p>
+    <div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:1.2rem;margin-top:2rem;max-width:900px;margin-left:auto;margin-right:auto;">
+      <div class="value-card fade-up"><div class="value-icon">🏋️</div><h4>Free Access</h4><p>Registered members get access to trial sessions for any sport.</p></div>
+      <div class="value-card fade-up"><div class="value-icon">📅</div><h4>Event Invites</h4><p>Get first-look invitations to competitions, tournaments, and open days.</p></div>
+      <div class="value-card fade-up"><div class="value-icon">📬</div><h4>Newsletter</h4><p>Weekly sports news, coaching tips, and academy announcements.</p></div>
+      <div class="value-card fade-up"><div class="value-icon">🎖️</div><h4>Recognition</h4><p>Track your progress and be recognised for athletic achievements.</p></div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer role="contentinfo">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <div class="footer-logo">⚡ SRC SPORTS</div>
+        <p>SRC Sports Academy — Pentecost University.</p>
+        <div class="social-links">
+          <a href="#" class="social-link" aria-label="Facebook">f</a>
+          <a href="#" class="social-link" aria-label="Twitter">𝕏</a>
+          <a href="#" class="social-link" aria-label="Instagram">📷</a>
+          <a href="#" class="social-link" aria-label="YouTube">▶</a>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h4>Quick Links</h4>
+        <a href="index.html">Home</a>
+        <a href="about.html">About Us</a>
+        <a href="activities.html">New Activities</a>
+        <a href="events.html">Events</a>
+      </div>
+      <div class="footer-col">
+        <h4>Sports</h4>
+        <a href="index.html#sports">Football</a>
+        <a href="activities.html">Wrestling</a>
+        <a href="activities.html">Taekwondo</a>
+        <a href="activities.html">Judo</a>
+      </div>
+      <div class="footer-col">
+        <h4>Account</h4>
+        <a href="register.html">Register</a>
+        <a href="book.html">Book Online</a>
+        <a href="blog.html">Blog</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2026 SRC Sports Academy — Pentecost University. All rights reserved.</p>
+      <p>Designed & Developed by <strong>HP</strong> | Images & Videos sourced from <a href="https://commons.wikimedia.org" target="_blank" rel="noopener">Wikimedia Commons</a> (CC licensed).</p>
+    </div>
+  </div>
+</footer>
+
+<button class="scroll-top" aria-label="Scroll to top">▲</button>
+
+</body>
+</html>

@@ -1,0 +1,343 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Book your training session at SRC Sports Academy. Select your sport, date, and time slot online." />
+  <title>Book a Session | SRC Sports Academy</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;600;700&family=Open+Sans:wght@400;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js" defer></script>
+  <script src="js/main.js" defer></script>
+</head>
+<body>
+
+<!-- PRELOADER -->
+<div id="preloader">
+  <video autoplay muted loop playsinline class="preloader-video">
+    <source src="https://assets.mixkit.co/videos/preview/mixkit-athlete-running-on-a-track-at-dusk-24340-large.mp4" type="video/mp4">
+  </video>
+  <div class="preloader-content">
+    <div class="nav-logo" style="font-size: 2rem;">⚡ SRC <span>SPORTS</span></div>
+    <p style="color: var(--primary); letter-spacing: 5px; margin-top: 1rem;">LOADING EXCELLENCE...</p>
+  </div>
+</div>
+
+<a href="#main-content" class="skip-link">Skip to main content</a>
+<div class="visitor-counter" role="status" aria-live="polite">
+  🏆 You are visitor <span id="visitor-count">1,248</span> to SRC Sports Academy
+</div>
+
+<nav id="navbar" role="navigation" aria-label="Main navigation">
+  <div class="nav-container">
+    <a href="index.html" class="nav-logo">
+      <div class="nav-logo-icon" aria-hidden="true">⚡</div>
+      SRC <span>SPORTS</span>
+    </a>
+    <ul class="nav-links" role="list">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="activities.html">Activities</a></li>
+      <li><a href="events.html">Events</a></li>
+      <li><a href="blog.html">Blog</a></li>
+      <li><a href="register.html">Register</a></li>
+      <li><a href="book.html" class="nav-book-btn active">Book Now</a></li>
+    </ul>
+    <div class="search-wrap nav-search" role="search">
+      <input type="search" id="search-input" placeholder="Search…" aria-label="Search" autocomplete="off" />
+      <button type="button" aria-label="Submit search">🔍</button>
+      <div id="search-results" role="listbox"></div>
+    </div>
+    <button class="hamburger" aria-label="Open navigation menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+  <nav class="mobile-nav" aria-label="Mobile navigation">
+    <a href="index.html">🏠 Home</a>
+    <a href="about.html">ℹ️ About</a>
+    <a href="activities.html">🥊 Activities</a>
+    <a href="events.html">📅 Events</a>
+    <a href="blog.html">📰 Blog</a>
+    <a href="register.html" class="active">📝 Register</a>
+    <a href="book.html" class="nav-book-btn active">📌 Book Now</a>
+  </nav>
+</nav>
+
+<main id="main-content">
+
+<section class="page-hero" style="position:relative;overflow:hidden;min-height:60vh;">
+  <div class="hero-video-wrap" aria-hidden="true">
+    <video autoplay muted loop playsinline poster="https://images.unsplash.com/photo-1505312922060-045d616eb6df?auto=format&fit=crop&w=1200&q=80">
+      <source src="https://assets.mixkit.co/videos/preview/mixkit-football-coach-giving-instructions-29954-large.mp4" type="video/mp4">
+    </video>
+  </div>
+  <div class="hero-overlay" aria-hidden="true" style="background: rgba(10,10,26,0.8);"></div>
+  <div class="hero-content" style="margin: 0 auto; text-align: center;">
+    <p class="breadcrumb"><a href="index.html">Home</a> › Book Online</p>
+    <h1 class="text-gold">Book a Training Session</h1>
+    <p>Reserve your spot in one of our professional coaching sessions. Fast, easy, and interactive booking.</p>
+  </div>
+</section>
+
+<section class="section section-card-bg" aria-labelledby="booking-video-title">
+  <div class="container">
+    <p class="section-title" id="booking-video-title">How to Book & Train</p>
+    <div class="section-divider"></div>
+    <div class="video-grid">
+      <div class="video-card fade-up">
+        <div class="video-wrapper video-embed">
+          <iframe
+            src="https://www.youtube.com/embed/MHhIgOvPnCE?rel=0&modestbranding=1"
+            title="Training session overview"
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+            allowfullscreen
+            loading="lazy">
+          </iframe>
+        </div>
+        <div class="video-card-info">
+          <span class="video-tag">Booking Guide</span>
+          <h3>How to Book Your Session</h3>
+          <p>Watch this quick guide to register, choose your sport, and prepare for your first training day.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section section-dark" aria-labelledby="booking-guide-title">
+  <div class="container">
+    <p class="section-title" id="booking-guide-title">Booking Made Simple</p>
+    <div class="section-divider"></div>
+    <div class="program-highlights fade-up" style="display:grid;grid-template-columns:repeat(auto-fill,minmax(180px,1fr));gap:1rem;margin-bottom:2rem;">
+      <div class="program-card" style="background:var(--bg-card);border:1px solid var(--border);border-radius:14px;padding:1rem;text-align:left;">
+        <h4>Football</h4>
+        <p>Technical skills, team strategy, and competitive match play for all levels.</p>
+      </div>
+      <div class="program-card" style="background:var(--bg-card);border:1px solid var(--border);border-radius:14px;padding:1rem;text-align:left;">
+        <h4>Rugby</h4>
+        <p>Strength, endurance, and contact awareness for university-level squads.</p>
+      </div>
+      <div class="program-card" style="background:var(--bg-card);border:1px solid var(--border);border-radius:14px;padding:1rem;text-align:left;">
+        <h4>Taekwondo</h4>
+        <p>Fast-paced martial arts training with Olympic-style technique coaching.</p>
+      </div>
+      <div class="program-card" style="background:var(--bg-card);border:1px solid var(--border);border-radius:14px;padding:1rem;text-align:left;">
+        <h4>Gymnastics</h4>
+        <p>Core control, balance, and progression across floor, beam and apparatus.</p>
+      </div>
+    </div>
+    <div class="booking-info fade-up">
+      <h3>Choose the best training pathway</h3>
+      <div class="info-steps">
+        <div class="info-step">
+          <div class="step-num">1</div>
+          <p>Select your sport and experience level.</p>
+        </div>
+        <div class="info-step">
+          <div class="step-num">2</div>
+          <p>Pick a session date and time that fits your campus schedule.</p>
+        </div>
+        <div class="info-step">
+          <div class="step-num">3</div>
+          <p>Complete your athlete profile and confirm your booking.</p>
+        </div>
+        <div class="info-step">
+          <div class="step-num">4</div>
+          <p>Receive a confirmation and prepare for your first training day.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- BOOKING FORM -->
+<section class="section section-dark">
+  <div class="container">
+
+    <!-- Success Message -->
+    <div id="book-success" class="hidden" style="display:none;background:rgba(34,197,94,0.1);border:1px solid #22c55e;border-radius:12px;padding:2rem;text-align:center;max-width:640px;margin:0 auto 2rem;" role="alert" aria-live="polite">
+      <div style="font-size:2.5rem;margin-bottom:0.5rem;">✅</div>
+      <h3 style="color:#22c55e;margin-bottom:0.5rem;">Booking Confirmed!</h3>
+      <p style="color:var(--text-muted);">Thank you for choosing SRC Sports Academy. A confirmation email with your session details has been sent to you. See you on the field!</p>
+      <a href="index.html" class="btn btn-outline mt-1">Back to Home</a>
+    </div>
+
+    <div class="form-wrapper fade-up" id="book-form-wrap">
+      
+      <!-- Progress Steps Bar -->
+      <div class="steps-bar" role="navigation" aria-label="Booking Progress">
+        <div class="step-item active">
+          <div class="step-circle">1</div>
+          <div class="step-label">Activity</div>
+        </div>
+        <div class="step-item">
+          <div class="step-circle">2</div>
+          <div class="step-label">Schedule</div>
+        </div>
+        <div class="step-item">
+          <div class="step-circle">3</div>
+          <div class="step-label">Details</div>
+        </div>
+      </div>
+
+      <form id="book-form" novalidate aria-label="Session booking form">
+
+        <!-- STEP 1: SPORT SELECTION -->
+        <div class="form-step active">
+          <h3 style="margin-bottom:1.5rem; text-align: center;">Choose Your Sport</h3>
+          <div class="form-group">
+            <label for="book-sport">Select Discipline <span class="required">*</span></label>
+            <select id="book-sport" name="sport" required>
+              <option value="">-- Choose a Sport --</option>
+              <optgroup label="Popular Sports">
+                <option value="football">Football</option>
+                <option value="rugby">Rugby</option>
+                <option value="table-tennis">Table Tennis</option>
+              </optgroup>
+              <optgroup label="New Activities">
+                <option value="wrestling">Wrestling</option>
+                <option value="taekwondo">Taekwondo</option>
+                <option value="judo">Judo</option>
+                <option value="volleyball">Volleyball</option>
+              </optgroup>
+              <optgroup label="Others">
+                <option value="ballet">Ballet</option>
+                <option value="gymnastics">Gymnastics</option>
+                <option value="handball">Handball</option>
+              </optgroup>
+            </select>
+            <span class="error-msg" role="alert">Please select a sport.</span>
+          </div>
+          <div class="form-group">
+            <label for="book-level">Experience Level</label>
+            <select id="book-level" name="level">
+              <option value="beginner">Beginner (Introductory)</option>
+              <option value="intermediate">Intermediate (Regular)</option>
+              <option value="advanced">Advanced (Competitive)</option>
+            </select>
+          </div>
+          <div style="display:flex; justify-content: flex-end; margin-top: 2rem;">
+            <button type="button" class="btn btn-primary next-step">Next: Select Time →</button>
+          </div>
+        </div>
+
+        <!-- STEP 2: DATE & TIME -->
+        <div class="form-step">
+          <h3 style="margin-bottom:1.5rem; text-align: center;">Pick a Date & Time</h3>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="book-date">Session Date <span class="required">*</span></label>
+              <input type="date" id="book-date" name="date" required min="2026-05-15" />
+              <span class="error-msg" role="alert">Please select a date.</span>
+            </div>
+            <div class="form-group">
+              <label for="book-time">Preferred Slot <span class="required">*</span></label>
+              <select id="book-time" name="time" required>
+                <option value="">-- Choose a Slot --</option>
+                <option value="morning">Morning (08:00 - 10:00)</option>
+                <option value="noon">Midday (12:00 - 14:00)</option>
+                <option value="evening">Evening (17:00 - 19:00)</option>
+              </select>
+              <span class="error-msg" role="alert">Please select a time slot.</span>
+            </div>
+          </div>
+          <p style="font-size: 0.8rem; color: var(--text-muted); margin-top: -0.5rem;">Note: Actual availability depends on the specific sport's schedule.</p>
+
+          <div style="display:flex; justify-content: space-between; margin-top: 2rem;">
+            <button type="button" class="btn btn-outline prev-step">← Back</button>
+            <button type="button" class="btn btn-primary next-step">Next: Personal Info →</button>
+          </div>
+        </div>
+
+        <!-- STEP 3: PERSONAL DETAILS -->
+        <div class="form-step">
+          <h3 style="margin-bottom:1.5rem; text-align: center;">Confirm Your Details</h3>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="book-fname">First Name <span class="required">*</span></label>
+              <input type="text" id="book-fname" name="fname" placeholder="e.g. Ama" required />
+              <span class="error-msg" role="alert">First name is required.</span>
+            </div>
+            <div class="form-group">
+              <label for="book-lname">Last Name <span class="required">*</span></label>
+              <input type="text" id="book-lname" name="lname" placeholder="e.g. Mensah" required />
+              <span class="error-msg" role="alert">Last name is required.</span>
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="book-email">Email Address <span class="required">*</span></label>
+            <input type="email" id="book-email" name="email" placeholder="email@example.com" required />
+            <span class="error-msg" role="alert">Valid email is required.</span>
+          </div>
+          <div class="form-group">
+            <label for="book-phone">Phone Number <span class="required">*</span></label>
+            <input type="tel" id="book-phone" name="phone" placeholder="+233..." required />
+            <span class="error-msg" role="alert">Phone number is required.</span>
+          </div>
+
+          <div class="form-group" style="margin-top: 1rem;">
+            <label class="form-check">
+              <input type="checkbox" required />
+              <span>I agree to the <a href="#">Terms of Participation</a> and Code of Conduct.</span>
+            </label>
+          </div>
+
+          <div style="display:flex; justify-content: space-between; margin-top: 2rem;">
+            <button type="button" class="btn btn-outline prev-step">← Back</button>
+            <button type="submit" class="btn btn-primary">⚡ Confirm Booking</button>
+          </div>
+        </div>
+
+      </form>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer role="contentinfo">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <div class="footer-logo">⚡ SRC SPORTS</div>
+        <p>SRC Sports Academy — Pentecost University.</p>
+        <div class="social-links">
+          <a href="#" class="social-link" aria-label="Facebook">f</a>
+          <a href="#" class="social-link" aria-label="Twitter">𝕏</a>
+          <a href="#" class="social-link" aria-label="Instagram">📷</a>
+          <a href="#" class="social-link" aria-label="YouTube">▶</a>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h4>Quick Links</h4>
+        <a href="index.html">Home</a>
+        <a href="about.html">About Us</a>
+        <a href="activities.html">New Activities</a>
+        <a href="events.html">Events</a>
+      </div>
+      <div class="footer-col">
+        <h4>Sports</h4>
+        <a href="index.html#sports">Football</a>
+        <a href="activities.html">Wrestling</a>
+        <a href="activities.html">Taekwondo</a>
+        <a href="activities.html">Judo</a>
+      </div>
+      <div class="footer-col">
+        <h4>Account</h4>
+        <a href="register.html">Register</a>
+        <a href="book.html">Book Online</a>
+        <a href="blog.html">Blog</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2026 SRC Sports Academy — Pentecost University.</p>
+      <p>Images: <a href="https://commons.wikimedia.org" target="_blank" rel="noopener">Wikimedia Commons</a> (CC licensed).</p>
+    </div>
+  </div>
+</footer>
+
+<button class="scroll-top" aria-label="Scroll to top">▲</button>
+
+</body>
+</html>

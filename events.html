@@ -1,0 +1,553 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="SRC Sports Academy Events – upcoming fixtures, athlete showcases, seat reservations, and live highlights." />
+  <title>Events | SRC Sports Academy</title>
+  <link rel="icon" href="/favicon.ico" />
+  <meta property="og:title" content="SRC Events — SRC Sports Academy" />
+  <meta property="og:description" content="Upcoming fixtures, athlete showcases, and seat reservations at SRC Sports Academy." />
+  <meta property="og:image" content="images/football.jpg" />
+  <meta property="og:url" content="https://example.org/events.html" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;600;700&family=Open+Sans:wght@400;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js" defer></script>
+  <script src="js/main.js" defer></script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "ItemList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "item": {
+          "@type": "Event",
+          "name": "Intervarsity Cup Final",
+          "startDate": "2026-06-14T16:00",
+          "location": { "@type": "Place", "name": "SRC Stadium" },
+          "image": "images/football.jpg",
+          "description": "Intervarsity Cup Final at Pentecost University"
+        }
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+
+<div id="preloader">
+  <video autoplay muted loop playsinline class="preloader-video">
+    <source src="https://assets.mixkit.co/videos/preview/mixkit-athlete-running-on-a-track-at-dusk-24340-large.mp4" type="video/mp4" />
+  </video>
+  <div class="preloader-content">
+    <div class="nav-logo" style="font-size: 2rem;">⚡ SRC <span>SPORTS</span></div>
+    <p style="color: var(--primary); letter-spacing: 5px; margin-top: 1rem;">LOADING EXCELLENCE...</p>
+  </div>
+</div>
+
+<a href="#main-content" class="skip-link">Skip to main content</a>
+<div class="visitor-counter" role="status" aria-live="polite">
+  🏆 You are visitor <span id="visitor-count">1,248</span> to SRC Sports Academy
+</div>
+
+<nav id="navbar" role="navigation" aria-label="Main navigation">
+  <div class="nav-container">
+    <a href="index.html" class="nav-logo">
+      <div class="nav-logo-icon" aria-hidden="true">⚡</div>
+      SRC <span>SPORTS</span>
+    </a>
+
+    <ul class="nav-links" role="list">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="activities.html">Activities</a></li>
+      <li><a href="events.html" class="active">Events</a></li>
+      <li><a href="blog.html">Blog</a></li>
+      <li><a href="register.html">Register</a></li>
+      <li><a href="book.html" class="nav-book-btn">Book Now</a></li>
+    </ul>
+
+    <div class="search-wrap nav-search" role="search">
+      <input type="search" id="search-input" placeholder="Search…" aria-label="Search the site" autocomplete="off" />
+      <button type="button" aria-label="Submit search">🔍</button>
+      <div id="search-results" role="listbox"></div>
+    </div>
+
+    <button class="hamburger" aria-label="Open navigation menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+
+  <nav class="mobile-nav" aria-label="Mobile navigation">
+    <a href="index.html">🏠 Home</a>
+    <a href="about.html">ℹ️ About</a>
+    <a href="activities.html">🥊 Activities</a>
+    <a href="events.html" class="active">📅 Events</a>
+    <a href="blog.html">📰 Blog</a>
+    <a href="register.html">📝 Register</a>
+    <a href="book.html" class="nav-book-btn">📌 Book Now</a>
+  </nav>
+</nav>
+
+<main id="main-content">
+
+<section class="page-hero" style="min-height: 60vh;">
+  <div class="hero-video-wrap" aria-hidden="true">
+    <video autoplay muted loop playsinline poster="https://images.unsplash.com/photo-1517649763962-0c623066013b?auto=format&fit=crop&w=1200&q=80">
+      <source src="https://assets.mixkit.co/videos/preview/mixkit-football-crowd-cheering-in-stadium-542-large.mp4" type="video/mp4" />
+    </video>
+  </div>
+  <div class="hero-overlay" aria-hidden="true" style="background: rgba(10,10,26,0.85);"></div>
+  <div class="hero-content" style="margin: 0 auto; text-align: center;">
+    <p class="breadcrumb"><a href="index.html">Home</a> › Events</p>
+    <h1 class="text-gold">SRC Events</h1>
+    <p>Reserve your seat, follow live highlights, and be part of the academy’s biggest competitions.</p>
+  </div>
+</section>
+
+<section class="section section-card-bg" aria-labelledby="events-video-title">
+  <div class="container">
+    <p class="section-title" id="events-video-title">Event Video Preview</p>
+    <div class="section-divider"></div>
+    <div class="video-grid">
+      <div class="video-card fade-up">
+        <div class="video-wrapper video-embed">
+          <iframe
+            src="https://www.youtube.com/embed/MHhIgOvPnCE?rel=0&modestbranding=1"
+            title="Event highlights preview"
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+            allowfullscreen
+            loading="lazy"></iframe>
+        </div>
+        <div class="video-card-info">
+          <span class="video-tag">Event Highlights</span>
+          <h3>Championship Showcase</h3>
+          <p>Watch the biggest SRC events and competition highlights from our academy season.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section section-dark" aria-labelledby="featured-title">
+  <div class="container">
+    <p class="section-title" id="featured-title">Featured Events</p>
+    <div class="section-divider"></div>
+
+    <article class="event-featured-card fade-up">
+      <div class="event-carousel-wrapper">
+        <div data-carousel data-autoplay="true" data-interval="6000" class="event-carousel">
+          <div class="carousel-inner">
+            <div class="carousel-item" style="background-image:url('images/football.jpg')">
+              <div class="slide-overlay"></div>
+              <div class="carousel-caption">
+                <div>
+                  <strong>Football Intervarsity Cup</strong>
+                  <span>Live action from the SRC football finals.</span>
+                </div>
+                <span>June 14, 2026</span>
+              </div>
+            </div>
+            <div class="carousel-item" style="background-image:url('images/rugby.jpg')">
+              <div class="slide-overlay"></div>
+              <div class="carousel-caption">
+                <div>
+                  <strong>Rugby 7s Championship</strong>
+                  <span>Power, speed, and strategic teamwork under lights.</span>
+                </div>
+                <span>June 22, 2026</span>
+              </div>
+            </div>
+            <div class="carousel-item" style="background-image:url('images/taekwondo.jpg')">
+              <div class="slide-overlay"></div>
+              <div class="carousel-caption">
+                <div>
+                  <strong>Taekwondo Showcase</strong>
+                  <span>Elite kicking displays from our new martial arts intake.</span>
+                </div>
+                <span>July 2, 2026</span>
+              </div>
+            </div>
+            <div class="carousel-item" style="background-image:url('images/Judo.jpg')">
+              <div class="slide-overlay"></div>
+              <div class="carousel-caption">
+                <div>
+                  <strong>Judo Youth Clinic</strong>
+                  <span>Technique, discipline, and Olympic-style training.</span>
+                </div>
+                <span>July 10, 2026</span>
+              </div>
+            </div>
+            <div class="carousel-item" style="background-image:url('images/Volleyball.jpg')">
+              <div class="slide-overlay"></div>
+              <div class="carousel-caption">
+                <div>
+                  <strong>Volleyball Campus Tournament</strong>
+                  <span>Indoor court battles with high-energy team play.</span>
+                </div>
+                <span>July 18, 2026</span>
+              </div>
+            </div>
+          </div>
+          <div class="carousel-controls">
+            <button data-carousel-button="prev" aria-label="Previous slide">‹</button>
+            <div class="carousel-dots" role="tablist" aria-label="Event highlights pagination"></div>
+            <button data-carousel-button="next" aria-label="Next slide">›</button>
+          </div>
+        </div>
+      </div>
+      <div class="event-featured-copy">
+        <span class="blog-tag">Event Highlights</span>
+        <h2>Experience the Academy's top events with premium coverage and exclusive athlete previews.</h2>
+        <p class="text-muted">From high-stakes football clashes to martial arts showcases, these events set the tone for SRC Sports Academy's 2026 season. Reserve your seat and follow the action across every sport.</p>
+        <div class="event-details-grid">
+          <div>
+            <strong>Venue</strong>
+            <p>Pentecost University Stadium &amp; Indoor Sports Halls</p>
+          </div>
+          <div>
+            <strong>Tickets</strong>
+            <p>Student access available. RSVP at the events desk.</p>
+          </div>
+          <div>
+            <strong>Highlights</strong>
+            <p>Live matches, athlete demos, training masterclasses.</p>
+          </div>
+        </div>
+        <a href="activities.html" class="btn btn-primary">View Event Schedule</a>
+      </div>
+    </article>
+  </div>
+</section>
+
+<section class="section section-card-bg" aria-labelledby="events-list-title">
+  <div class="container">
+    <p class="section-title" id="events-list-title">Upcoming Events</p>
+    <div class="section-divider"></div>
+    <p class="section-sub">Browse events by category, view full details, and reserve your place instantly.</p>
+
+    <div class="event-filter-bar">
+      <button class="event-filter-btn active" type="button" data-filter="all">All</button>
+      <button class="event-filter-btn" type="button" data-filter="football">Football</button>
+      <button class="event-filter-btn" type="button" data-filter="rugby">Rugby</button>
+      <button class="event-filter-btn" type="button" data-filter="martial-arts">Martial Arts</button>
+      <button class="event-filter-btn" type="button" data-filter="volleyball">Volleyball</button>
+    </div>
+
+    <div class="events-list">
+      <article class="event-card fade-up" data-category="football" data-title="Intervarsity Cup Final" data-description="Watch SRC Football take on their fiercest rivals in the campus championship decider under stadium lights." data-date="June 14, 2026" data-time="16:00" data-venue="SRC Stadium" data-ticket="Free for students, GHC 10 general admission" data-organizer="SRC Athletics" data-seats="250" data-gallery="images/football.jpg,images/Football player.jpg">
+        <img src="images/football.jpg" alt="Football intervarsity cup" loading="lazy" />
+        <div class="event-info">
+          <span class="event-badge">Football</span>
+          <h3>Intervarsity Cup Final</h3>
+          <p>6:00 PM kick-off in the SRC Stadium. Join the crowd and support the team.</p>
+          <div class="event-meta">📍 SRC Stadium · 🗓 June 14 · Seats left: <strong class="event-seat-count">250</strong></div>
+          <div class="event-actions">
+            <button type="button" class="btn btn-outline event-detail-btn">View Details</button>
+            <button type="button" class="btn btn-primary event-book-btn">Reserve Spot</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="event-card fade-up" data-category="rugby" data-title="Rugby 7s Showcase" data-description="Experience fast-paced university sevens action as SRC clubs compete for the regional title." data-date="June 22, 2026" data-time="14:00" data-venue="SRC Field" data-ticket="GHC 15 general admission" data-organizer="Rugby Committee" data-seats="180" data-gallery="images/rugby.jpg,images/football.jpg">
+        <img src="images/rugby.jpg" alt="Rugby 7s championship" loading="lazy" />
+        <div class="event-info">
+          <span class="event-badge">Rugby</span>
+          <h3>Rugby 7s Showcase</h3>
+          <p>Sixteen teams, explosive tackles, and rapid scoring in a single-day festival.</p>
+          <div class="event-meta">📍 SRC Field · 🗓 June 22 · Seats left: <strong class="event-seat-count">180</strong></div>
+          <div class="event-actions">
+            <button type="button" class="btn btn-outline event-detail-btn">View Details</button>
+            <button type="button" class="btn btn-primary event-book-btn">Reserve Spot</button>
+          </div>
+        </div>
+      </article>
+
+    </div><!-- /.events-list -->
+  </div>
+</section>
+
+<section class="section section-card-bg" aria-labelledby="experience-title">
+  <div class="container">
+    <p class="section-title" id="experience-title">Event Experience</p>
+    <div class="section-divider"></div>
+    <p class="section-sub">What it feels like to attend SRC's most anticipated sports showcases.</p>
+    <div class="event-experience-grid fade-up">
+      <article class="experience-card">
+        <h4>Championship Preview</h4>
+        <p>Get early access to match previews, athlete lineups, and tactical insights before every SRC event.</p>
+      </article>
+      <article class="experience-card">
+        <h4>Live Athlete Access</h4>
+        <p>Meet coaches and players during open training sessions, Q&amp;A panels, and post-match analysis.</p>
+      </article>
+      <article class="experience-card">
+        <h4>Fan Atmosphere</h4>
+        <p>Enjoy packed stands, live music, halftime shows, and a vibrant campus energy for every fixture.</p>
+      </article>
+      <article class="experience-card">
+        <h4>Student Benefits</h4>
+        <p>Students receive discounted entry, reserved seating, and invites to exclusive training days.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="section section-dark" aria-labelledby="quick-reserve-title">
+  <div class="container">
+    <p class="section-title" id="quick-reserve-title">Quick Seat Reservation</p>
+
+      <article class="event-card fade-up" data-category="martial-arts" data-title="Taekwondo Skills Exhibition" data-description="Join our martial arts showcase featuring elite sparring, board breaks, and new student demonstrations." data-date="July 2, 2026" data-time="11:00" data-venue="Indoor Hall" data-ticket="Free for students, GHC 5 visitors" data-organizer="Martial Arts Dept" data-seats="120" data-gallery="images/taekwondo.jpg,images/TableTennis.jpg">
+        <img src="images/taekwondo.jpg" alt="Taekwondo demonstration" loading="lazy" />
+        <div class="event-info">
+          <span class="event-badge">Taekwondo</span>
+          <h3>Taekwondo Skills Exhibition</h3>
+          <p>See sharp kicking technique, board breaking, and live student sparring in action.</p>
+          <div class="event-meta">📍 Indoor Hall · 🗓 July 2 · Seats left: <strong class="event-seat-count">120</strong></div>
+          <div class="event-actions">
+            <button type="button" class="btn btn-outline event-detail-btn">View Details</button>
+            <button type="button" class="btn btn-primary event-book-btn">Reserve Spot</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="event-card fade-up" data-category="martial-arts" data-title="Judo Youth Clinic" data-description="Learn throwing techniques and mindset training from our Judo coaches during this weekend clinic." data-date="July 10, 2026" data-time="10:00" data-venue="Martial Arts Arena" data-ticket="GHC 8 registration fee" data-organizer="Judo Club" data-seats="80" data-gallery="images/Judo.jpg,images/taekwondo.jpg">
+        <img src="images/Judo.jpg" alt="Judo youth clinic" loading="lazy" />
+        <div class="event-info">
+          <span class="event-badge">Judo</span>
+          <h3>Judo Youth Clinic</h3>
+          <p>Discover Judo fundamentals with drills, partner practice, and coach coaching.</p>
+          <div class="event-meta">📍 Martial Arts Arena · 🗓 July 10 · Seats left: <strong class="event-seat-count">80</strong></div>
+          <div class="event-actions">
+            <button type="button" class="btn btn-outline event-detail-btn">View Details</button>
+            <button type="button" class="btn btn-primary event-book-btn">Reserve Spot</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="event-card fade-up" data-category="volleyball" data-title="Campus Volleyball Tournament" data-description="Catch fast rallies and powerful spikes across our indoor courts in SRC’s new volleyball season opener." data-date="July 18, 2026" data-time="15:00" data-venue="Indoor Court" data-ticket="GHC 10 general admission" data-organizer="Volleyball Committee" data-seats="140" data-gallery="images/Volleyball.jpg,images/volley.jpg">
+        <img src="images/Volleyball.jpg" alt="Volleyball campus tournament" loading="lazy" />
+        <div class="event-info">
+          <span class="event-badge">Volleyball</span>
+          <h3>Campus Volleyball Tournament</h3>
+          <p>Teams battle through pool play and championship matches in an electrifying indoor tournament.</p>
+          <div class="event-meta">📍 Indoor Court · 🗓 July 18 · Seats left: <strong class="event-seat-count">140</strong></div>
+          <div class="event-actions">
+            <button type="button" class="btn btn-outline event-detail-btn">View Details</button>
+            <button type="button" class="btn btn-primary event-book-btn">Reserve Spot</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="event-card fade-up" data-category="martial-arts" data-title="Wrestling Open Day" data-description="Join our mat sessions and see live technique breakdowns from the SRC wrestling squad." data-date="July 24, 2026" data-time="13:00" data-venue="Strength Arena" data-ticket="GHC 5 visitors" data-organizer="Wrestling Club" data-seats="100" data-gallery="images/wrestling.jpg,images/football.jpg">
+        <img src="images/wrestling.jpg" alt="Wrestling open day" loading="lazy" />
+        <div class="event-info">
+          <span class="event-badge">Wrestling</span>
+          <h3>Wrestling Open Day</h3>
+          <p>Get inside the ring with a live wrestling clinic and training demonstrations.</p>
+          <div class="event-meta">📍 Strength Arena · 🗓 July 24 · Seats left: <strong class="event-seat-count">100</strong></div>
+          <div class="event-actions">
+            <button type="button" class="btn btn-outline event-detail-btn">View Details</button>
+            <button type="button" class="btn btn-primary event-book-btn">Reserve Spot</button>
+          </div>
+        </div>
+      </article>
+    </div><!-- /.events-list -->
+  </div>
+</section>
+
+<section class="section section-dark" aria-labelledby="quick-reserve-title">
+  <div class="container">
+    <p class="section-title" id="quick-reserve-title">Quick Seat Reservation</p>
+    <div class="section-divider"></div>
+    <p class="section-sub">Reserve seats instantly for any upcoming SRC event without leaving the page.</p>
+
+    <div class="form-wrapper fade-up" style="max-width:720px;margin:0 auto;">
+      <form id="quick-reserve-form" novalidate aria-label="Event seat reservation form">
+        <div class="form-group">
+          <label for="quick-event-select">Select Event <span class="required">*</span></label>
+          <select id="quick-event-select" name="event" required>
+            <option value="">— Choose an event —</option>
+            <option value="intervarsity-cup-final">Intervarsity Cup Final</option>
+            <option value="rugby-7s-showcase">Rugby 7s Showcase</option>
+            <option value="taekwondo-skills-exhibition">Taekwondo Skills Exhibition</option>
+            <option value="judo-youth-clinic">Judo Youth Clinic</option>
+            <option value="campus-volleyball-tournament">Campus Volleyball Tournament</option>
+            <option value="wrestling-open-day">Wrestling Open Day</option>
+          </select>
+          <span class="error-msg" role="alert">Please select an event.</span>
+        </div>
+        <div class="form-row">
+          <div class="form-group">
+            <label for="quick-ticket-count">Tickets</label>
+            <select id="quick-ticket-count" name="tickets" disabled>
+              <option value="">Select event first</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="quick-seat-availability">Available seats</label>
+            <div id="quick-seat-availability" style="padding:0.9rem 1rem;border:1px solid var(--border);border-radius:10px;background:var(--bg-card);font-size:0.95rem;color:var(--text-light);">Choose an event to see availability.</div>
+          </div>
+        </div>
+        <div class="form-row">
+          <div class="form-group">
+            <label for="quick-name">Full Name</label>
+            <input id="quick-name" name="name" type="text" placeholder="Your full name" required />
+            <span class="error-msg" role="alert">Please enter your name.</span>
+          </div>
+          <div class="form-group">
+            <label for="quick-email">Email</label>
+            <input id="quick-email" name="email" type="email" placeholder="email@example.com" required />
+            <span class="error-msg" role="alert">Please enter a valid email.</span>
+          </div>
+        </div>
+        <div class="form-group">
+          <label for="quick-phone">Phone Number</label>
+          <input id="quick-phone" name="phone" type="tel" placeholder="+233 24 000 0000" required />
+          <span class="error-msg" role="alert">Please enter your phone number.</span>
+        </div>
+        <div class="form-group">
+          <label for="quick-note">Additional Notes</label>
+          <textarea id="quick-note" name="note" placeholder="Seating preference, guest names, or accessibility requests"></textarea>
+        </div>
+        <div id="quick-reserve-message" class="error-msg" style="display:none; margin-bottom: 1rem;"></div>
+        <button type="submit" class="btn btn-primary">Reserve Seats</button>
+      </form>
+    </div>
+  </div>
+</section>
+
+<div class="modal" id="event-modal" aria-hidden="true">
+  <div class="modal-dialog">
+    <button type="button" class="modal-close" data-modal-close aria-label="Close modal">×</button>
+    <div class="modal-content">
+      <div class="modal-hero" id="modal-hero"></div>
+      <div class="modal-body">
+        <span class="blog-tag" id="modal-category"></span>
+        <h2 id="modal-title"></h2>
+        <p id="modal-description"></p>
+        <div class="modal-meta">
+          <div><strong>Date</strong><span id="modal-date"></span></div>
+          <div><strong>Time</strong><span id="modal-time"></span></div>
+          <div><strong>Venue</strong><span id="modal-venue"></span></div>
+          <div><strong>Tickets</strong><span id="modal-ticket"></span></div>
+          <div><strong>Organizer</strong><span id="modal-organizer"></span></div>
+          <div><strong>Available Seats</strong><span id="modal-seats"></span></div>
+        </div>
+
+        <div class="modal-booking hidden" id="modal-booking">
+          <h3>Reserve your spot</h3>
+          <p class="text-muted">Please complete the form below to secure your seat for this event.</p>
+          <form id="modal-booking-form">
+            <div class="form-row">
+              <div class="form-group">
+                <label for="booking-name">Full Name</label>
+                <input id="booking-name" name="name" type="text" required placeholder="Your full name" />
+              </div>
+              <div class="form-group">
+                <label for="booking-email">Email Address</label>
+                <input id="booking-email" name="email" type="email" required placeholder="example@domain.com" />
+              </div>
+            </div>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="booking-phone">Phone Number</label>
+                <input id="booking-phone" name="phone" type="tel" placeholder="+233 24 000 0000" />
+              </div>
+              <div class="form-group">
+                <label for="booking-tickets">Tickets</label>
+                <select id="booking-tickets" name="tickets">
+                  <option value="1">1 ticket</option>
+                  <option value="2">2 tickets</option>
+                  <option value="3">3 tickets</option>
+                  <option value="4">4 tickets</option>
+                </select>
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="booking-note">Special request</label>
+              <textarea id="booking-note" name="note" placeholder="Any accessibility or seating request?"></textarea>
+            </div>
+            <div class="error-msg hidden" id="booking-error"></div>
+            <button type="submit" class="btn btn-primary">Confirm Reservation</button>
+          </form>
+          <div class="booking-success hidden" id="booking-success">
+            <h3>Reservation Confirmed!</h3>
+            <p id="booking-success-text">Your request has been received. We will contact you shortly with confirmation details.</p>
+          </div>
+        </div>
+
+        <div class="modal-actions">
+          <button type="button" class="btn btn-outline" data-modal-close>Close</button>
+          <button type="button" class="btn btn-primary" id="modal-book-now">Book Now</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="toast" id="booking-toast" aria-live="polite" aria-atomic="true">
+  <div class="toast-message" id="booking-toast-message"></div>
+  <button type="button" class="toast-close" id="booking-toast-close" aria-label="Dismiss notification">×</button>
+</div>
+
+<section class="section section-dark" style="text-align:center;">
+  <div class="container">
+    <h2 class="text-gold">Never Miss an Update</h2>
+    <div class="section-divider"></div>
+    <p class="text-muted" style="max-width:440px;margin:0 auto 2rem;">Subscribe to the SRC Sports Academy newsletter for the latest match results, event announcements, and training tips.</p>
+    <a href="register.html#newsletter" class="btn btn-primary">📬 Subscribe to Newsletter</a>
+  </div>
+</section>
+
+</main>
+
+<footer role="contentinfo">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <div class="footer-logo">⚡ SRC SPORTS</div>
+        <p>SRC Sports Academy — Pentecost University's premier sports development platform.</p>
+        <div class="social-links">
+          <a href="#" class="social-link" aria-label="Facebook">f</a>
+          <a href="#" class="social-link" aria-label="Twitter">𝕏</a>
+          <a href="#" class="social-link" aria-label="Instagram">📷</a>
+          <a href="#" class="social-link" aria-label="YouTube">▶</a>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h4>Quick Links</h4>
+        <a href="index.html">Home</a>
+        <a href="about.html">About Us</a>
+        <a href="activities.html">New Activities</a>
+        <a href="events.html">Events</a>
+      </div>
+      <div class="footer-col">
+        <h4>Categories</h4>
+        <a href="#">Football</a>
+        <a href="#">Rugby</a>
+        <a href="#">Academy News</a>
+        <a href="#">Community</a>
+      </div>
+      <div class="footer-col">
+        <h4>Get Involved</h4>
+        <a href="register.html">Register</a>
+        <a href="book.html">Book Online</a>
+        <a href="register.html#newsletter">Newsletter</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2026 SRC Sports Academy — Pentecost University.</p>
+      <p>Images: <a href="https://commons.wikimedia.org" target="_blank" rel="noopener">Wikimedia Commons</a> (CC licensed).</p>
+    </div>
+  </div>
+</footer>
+
+<button class="scroll-top" aria-label="Scroll to top">▲</button>
+
+</body>
+</html>
